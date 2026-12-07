@@ -10,7 +10,7 @@
 	"descriptionmsg": "bs-player-extension-description",
 	"type": "bluespice",
 	"requires": {
-		"MediaWiki": ">= 1.39.0"
+		"MediaWiki": ">= 1.47.0"
 	},
 	"attributes": {
 		"BlueSpiceFoundation": {
