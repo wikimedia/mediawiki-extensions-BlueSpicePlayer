@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-player-extension-description": "صفحے تے میڈیا پلیئر پاؤ۔",
+	"bs-player-file-does-not-exist": "فائل موجود کائنی۔",
+	"bs-player-unsupported-type": "ایہ فائل قسم سہارے وچ کائنی۔",
+	"bs-player-config-prefwidth": "ویڈیوز دی طے شدہ چوڑائی",
+	"bs-player-config-prefheight": "ویڈیوز دی طے شدہ اُچائی",
+	"prefs-videoplayer": "ویڈیو چلاوݨ آلا"
+}
